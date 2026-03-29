@@ -1,0 +1,174 @@
+2026-03-29 13:04:16 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:04:16 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:04:16 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:04:16 | INFO     | main | eRateSaver API ready
+2026-03-29 13:04:45 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:04:45 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:04:45 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:04:45 | INFO     | main | eRateSaver API ready
+2026-03-29 13:04:45 | INFO     | apis.user_routes | Email check requested for: test@example.com
+2026-03-29 13:04:45 | INFO     | apis.user_routes | User not found: test@example.com
+2026-03-29 13:04:56 | INFO     | apis.user_routes | Registration requested for: test@example.com
+2026-03-29 13:04:56 | INFO     | apis.user_routes | User registered successfully: test@example.com
+2026-03-29 13:05:04 | INFO     | apis.user_routes | Email check requested for: test@example.com
+2026-03-29 13:05:04 | INFO     | apis.user_routes | User found: test@example.com
+2026-03-29 13:05:10 | INFO     | apis.user_routes | Registration requested for: test@example.com
+2026-03-29 13:05:10 | WARNING  | apis.user_routes | Duplicate registration attempt: test@example.com
+2026-03-29 13:06:48 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:06:48 | INFO     | main | eRateSaver API ready
+2026-03-29 13:07:06 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:07:06 | INFO     | main | eRateSaver API ready
+2026-03-29 13:07:31 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:07:31 | INFO     | main | eRateSaver API ready
+2026-03-29 13:07:49 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:07:49 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:07:49 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:07:49 | INFO     | main | eRateSaver API ready
+2026-03-29 13:08:18 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:08:21 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:08:21 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:08:21 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:08:21 | INFO     | main | eRateSaver API ready
+2026-03-29 13:09:02 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:09:02 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:09:02 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:09:02 | INFO     | main | eRateSaver API ready
+2026-03-29 13:09:30 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:09:30 | INFO     | apis.user_routes | User not found: pveerababu199966@gmail.com
+2026-03-29 13:09:39 | INFO     | apis.user_routes | Registration requested for: pveerababu199966@gmail.com
+2026-03-29 13:09:39 | INFO     | apis.user_routes | User registered successfully: pveerababu199966@gmail.com
+2026-03-29 13:09:48 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:09:48 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:09:55 | INFO     | apis.user_routes | Email check requested for: new@test.com
+2026-03-29 13:09:55 | INFO     | apis.user_routes | User not found: new@test.com
+2026-03-29 13:10:04 | INFO     | apis.user_routes | Registration requested for: new@test.com
+2026-03-29 13:10:04 | INFO     | apis.user_routes | User registered successfully: new@test.com
+2026-03-29 13:10:28 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:10:32 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:10:32 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:10:32 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:10:32 | INFO     | main | eRateSaver API ready
+2026-03-29 13:10:47 | INFO     | apis.user_routes | Registration requested for: test@example.com
+2026-03-29 13:10:47 | INFO     | apis.user_routes | User registered successfully: test@example.com
+2026-03-29 13:10:57 | INFO     | apis.user_routes | Email check requested for: test@example.com
+2026-03-29 13:10:57 | INFO     | apis.user_routes | User found: test@example.com
+2026-03-29 13:11:04 | INFO     | apis.user_routes | Registration requested for: test@example.com
+2026-03-29 13:11:04 | WARNING  | apis.user_routes | Duplicate registration attempt: test@example.com
+2026-03-29 13:11:05 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:11:05 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:11:10 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:11:10 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:11:17 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:11:17 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:11:24 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:11:24 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:11:42 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:11:42 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:11:52 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:11:55 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:11:55 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:11:55 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:11:55 | INFO     | main | eRateSaver API ready
+2026-03-29 13:14:01 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:14:03 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:14:03 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:14:03 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:14:03 | INFO     | main | eRateSaver API ready
+2026-03-29 13:14:04 | INFO     | apis.user_routes | Email check requested for: test@example.com
+2026-03-29 13:14:04 | INFO     | apis.user_routes | User found: test@example.com
+2026-03-29 13:14:14 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:14:14 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:14:26 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:14:26 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:15:09 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:15:13 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:15:13 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:15:13 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:15:13 | INFO     | main | eRateSaver API ready
+2026-03-29 13:15:52 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:15:52 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:16:10 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:16:10 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:18:35 | INFO     | apis.user_routes | Email check requested for: test@gmail.com
+2026-03-29 13:18:35 | INFO     | apis.user_routes | User not found: test@gmail.com
+2026-03-29 13:19:39 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:19:39 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:19:44 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:19:44 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:22:19 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:22:19 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:22:19 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:22:19 | INFO     | main | eRateSaver API ready
+2026-03-29 13:24:36 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:24:36 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:24:44 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:24:44 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:24:49 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:24:49 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:25:09 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:25:09 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:25:28 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:25:28 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:26:06 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:26:06 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:26:30 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:26:30 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:28:56 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:28:56 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:32:01 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:32:01 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:32:22 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:32:22 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:32:26 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:32:26 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:36:14 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:36:14 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:36:18 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:36:18 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:36:18 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:36:18 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:36:18 | INFO     | main | eRateSaver API ready
+2026-03-29 13:36:18 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:36:18 | INFO     | main | eRateSaver API ready
+2026-03-29 13:36:51 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:36:51 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:36:51 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:36:51 | INFO     | main | eRateSaver API ready
+2026-03-29 13:37:25 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:37:25 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:38:05 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:38:08 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:38:08 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:38:08 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:38:08 | INFO     | main | eRateSaver API ready
+2026-03-29 13:46:46 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:46:46 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:46:57 | INFO     | apis.user_routes | Email check requested for: pveerababu199@gmail.com
+2026-03-29 13:46:57 | INFO     | apis.user_routes | User not found: pveerababu199@gmail.com
+2026-03-29 13:50:36 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:50:40 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:50:40 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:50:40 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:50:40 | INFO     | main | eRateSaver API ready
+2026-03-29 13:50:41 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:50:52 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:50:52 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:50:52 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:50:52 | INFO     | main | eRateSaver API ready
+2026-03-29 13:50:58 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:50:58 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:50:58 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:50:58 | INFO     | main | eRateSaver API ready
+2026-03-29 13:51:15 | INFO     | main | Shutting down eRateSaver API...
+2026-03-29 13:51:18 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:51:18 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:51:18 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:51:18 | INFO     | main | eRateSaver API ready
+2026-03-29 13:51:45 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:51:45 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:52:08 | INFO     | apis.user_routes | Email check requested for: pveerababu199966@gmail.com
+2026-03-29 13:52:08 | INFO     | apis.user_routes | User found: pveerababu199966@gmail.com
+2026-03-29 13:53:30 | INFO     | main | Starting eRateSaver API...
+2026-03-29 13:53:30 | INFO     | database.db | Initializing database at C:\Users\pveer\OneDrive\Desktop\sub_project\eratesaver\eratesaverbackend\database\eratesaver.db
+2026-03-29 13:53:30 | INFO     | database.db | Database initialized successfully
+2026-03-29 13:53:30 | INFO     | main | eRateSaver API ready

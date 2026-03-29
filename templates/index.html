@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>eRateSaver — Compare Loans & Insurance Rates Instantly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', path='css/style.css') }}"
+    />
+  </head>
+  <body>
+    <!-- TICKER -->
+    <div class="ticker"><div class="t-track" id="tTrack"></div></div>
+
+    <!-- HEADER -->
+    <header>
+      <div class="hdr">
+        <a href="#" class="logo"><em>e</em>RateSaver</a>
+        <nav>
+          <a href="#loans">Loans</a>
+          <a href="#insurance">Insurance</a>
+          <a href="#how">How It Works</a>
+          <div class="nsep"></div>
+          <a href="#">For Lenders</a>
+        </nav>
+        <button
+          class="hcta"
+          onclick="document.getElementById('sfEmailInput').focus()"
+        >
+          Compare Rates →
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-in">
+        <!-- LEFT: headline + proof -->
+        <div>
+          <div class="eyebrow fu">300+ lenders compared in real time</div>
+          <h1 class="fu d1">Stop paying<br />the <em>wrong rate</em></h1>
+          <p class="hero-sub fu d2">
+            Compare personal loans, payday loans, home &amp; auto insurance in
+            under 3 minutes. Real offers. No spam. No hard credit pull.
+          </p>
+          <div class="proof-row fu d3">
+            <div class="proof-i">
+              <div class="proof-ck">
+                <svg viewBox="0 0 9 7">
+                  <polyline points="1,3.5 3.5,6 8,1" />
+                </svg>
+              </div>
+              Soft inquiry only
+            </div>
+            <div class="pdot"></div>
+            <div class="proof-i">
+              <div class="proof-ck">
+                <svg viewBox="0 0 9 7">
+                  <polyline points="1,3.5 3.5,6 8,1" />
+                </svg>
+              </div>
+              Free forever
+            </div>
+            <div class="pdot"></div>
+            <div class="proof-i">
+              <div class="proof-ck">
+                <svg viewBox="0 0 9 7">
+                  <polyline points="1,3.5 3.5,6 8,1" />
+                </svg>
+              </div>
+              256-bit encrypted
+            </div>
+            <div class="pdot"></div>
+            <div class="proof-i">
+              <div class="proof-ck">
+                <svg viewBox="0 0 9 7">
+                  <polyline points="1,3.5 3.5,6 8,1" />
+                </svg>
+              </div>
+              TCPA compliant
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: SMART FORM CARD -->
+        <div class="sf-wrap fu d3">
+          <div class="sf-float f2">
+            <div class="sf-fv"><span>$2,847</span></div>
+            <div class="sf-fl">avg. annual savings</div>
+          </div>
+
+          <div class="sf-card">
+            <div class="sf-card-hd">
+              <span class="sf-card-ht">Smart rate finder</span>
+              <span class="sf-live">Live offers</span>
+            </div>
+
+            <!-- ═══ PANEL 1: EMAIL ENTRY ═══ -->
+            <div class="sf-panel active" id="panelEmail">
+              <div class="s1-body">
+                <p class="s1-title">Start with your email</p>
+                <p class="s1-sub">
+                  Returning users get instant offers.<br />New users matched in
+                  60 seconds.
+                </p>
+                <label class="s1-label" for="sfEmailInput">Email address</label>
+                <div class="s1-row">
+                  <input
+                    class="s1-input"
+                    id="sfEmailInput"
+                    type="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    onkeydown="if (event.key === 'Enter') checkEmail();"
+                  />
+                  <button class="s1-btn" id="sfEmailBtn" onclick="checkEmail()">
+                    Continue →
+                  </button>
+                </div>
+                <div class="s1-err" id="sfEmailErr">
+                  Please enter a valid email address.
+                </div>
+                <p class="s1-note">
+                  <svg
+                    width="12"
+                    height="12"
+                    viewBox="0 0 12 12"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  >
+                    <rect x="1" y="1" width="10" height="10" rx="2" />
+                    <path d="M6 4v2.5M6 8v.5" />
+                  </svg>
+                  Soft credit pull only — your score stays safe
+                </p>
+              </div>
+              <div class="s1-foot">
+                Trusted by 187,000+ Americans this month
+              </div>
+            </div>
+
+            <!-- ═══ PANEL 2: CHECKING ═══ -->
+            <div class="sf-panel" id="panelChecking">
+              <div class="s2-body">
+                <div class="s2-spin"></div>
+                <div class="s2-title">Checking your profile…</div>
+                <div class="s2-email" id="s2EmailDisplay"></div>
+                <div class="s2-steps">
+                  <div class="s2-step active" id="chk1">
+                    <div class="s2-step-dot"></div>
+                    Looking up your email
+                  </div>
+                  <div class="s2-step" id="chk2">
+                    <div class="s2-step-dot"></div>
+                    Checking existing profile
+                  </div>
+                  <div class="s2-step" id="chk3">
+                    <div class="s2-step-dot"></div>
+                    Matching lender criteria
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ═══ PANEL 3A: FOUND — WELCOME BACK ═══ -->
+            <div class="sf-panel" id="panelFound">
+              <div class="s3-body">
+                <div class="s3-badge">
+                  <svg viewBox="0 0 10 10">
+                    <circle cx="5" cy="5" r="4" />
+                    <path d="M3 5l1.5 1.5L7 3.5" />
+                  </svg>
+                  Profile found
+                </div>
+                <div class="s3-top">
+                  <div class="s3-avatar" id="s3Avatar">JD</div>
+                  <div>
+                    <div class="s3-name" id="s3Name">Welcome back, John!</div>
+                    <div class="s3-email-tag" id="s3EmailTag">
+                      test@gmail.com
+                    </div>
+                  </div>
+                </div>
+                <div class="s3-profile" id="s3ProfileGrid"></div>
+                <button class="s3-send-btn" onclick="sendToLender()">
+                  <svg viewBox="0 0 16 16">
+                    <path d="M2 8l12-6-6 12-2-4-4-2z" />
+                  </svg>
+                  Send My Profile to Lenders
+                </button>
+                <p class="s3-notme" onclick="resetForm()">
+                  Not you? Start fresh →
+                </p>
+              </div>
+            </div>
+
+            <!-- ═══ PANEL 3B: NOT FOUND — NEW USER FORM ═══ -->
+            <div class="sf-panel" id="panelNew">
+              <div class="s4-body">
+                <div class="s4-badge">
+                  <svg
+                    width="10"
+                    height="10"
+                    viewBox="0 0 10 10"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="5" cy="5" r="4" />
+                    <path d="M5 3v2M5 7v.5" />
+                  </svg>
+                  New to eRateSaver
+                </div>
+                <div class="s4-title">Tell us a bit more</div>
+                <div class="s4-sub">60 seconds to your best rate.</div>
+                <div class="s4-email-show">
+                  <svg viewBox="0 0 12 12">
+                    <rect x="1" y="2.5" width="10" height="7" rx="1" />
+                    <path d="M1 4l5 3.5L11 4" />
+                  </svg>
+                  <span id="s4EmailShow"></span>
+                </div>
+                <div class="s4-grid">
+                  <div class="s4-field">
+                    <label>First Name</label>
+                    <input
+                      type="text"
+                      id="s4First"
+                      placeholder="John"
+                      autocomplete="given-name"
+                    />
+                  </div>
+                  <div class="s4-field">
+                    <label>Last Name</label>
+                    <input
+                      type="text"
+                      id="s4Last"
+                      placeholder="Doe"
+                      autocomplete="family-name"
+                    />
+                  </div>
+                  <div class="s4-field">
+                    <label>ZIP Code</label>
+                    <input
+                      type="text"
+                      id="s4Zip"
+                      placeholder="90210"
+                      maxlength="5"
+                      autocomplete="postal-code"
+                    />
+                  </div>
+                  <div class="s4-field">
+                    <label
+                      >Phone <span class="s4-opt-tag">optional</span></label
+                    >
+                    <input
+                      type="tel"
+                      id="s4Phone"
+                      placeholder="(555) 000-0000"
+                      autocomplete="tel"
+                    />
+                  </div>
+                  <div class="s4-field">
+                    <label>Credit Score</label>
+                    <select id="s4Credit">
+                      <option value="">Select range</option>
+                      <option value="Poor (300–579)">Poor (300–579)</option>
+                      <option value="Fair (580–669)">Fair (580–669)</option>
+                      <option value="Good (670–739)">Good (670–739)</option>
+                      <option value="Excellent (740+)">Excellent (740+)</option>
+                    </select>
+                  </div>
+                  <div class="s4-field">
+                    <label>Loan Amount</label>
+                    <select id="s4Loan">
+                      <option value="">Select amount</option>
+                      <option value="$1K – $5K">$1K – $5K</option>
+                      <option value="$5K – $15K">$5K – $15K</option>
+                      <option value="$15K – $35K">$15K – $35K</option>
+                      <option value="$35K+">$35K+</option>
+                    </select>
+                  </div>
+                </div>
+                <p class="s4-ph-note">
+                  📞 Adding phone gets faster offers — never required
+                </p>
+                <div class="s4-err" id="s4Err">
+                  Please complete all required fields and check the consent box.
+                </div>
+                <div class="consent-wrap">
+                  <input type="checkbox" id="s4Consent" />
+                  <div class="consent-text">
+                    By submitting, I agree to the
+                    <strong>Terms of Service</strong> and
+                    <strong>Privacy Policy</strong>, and consent to be contacted
+                    by eRateSaver's lender network via phone, email, or SMS —
+                    including automated calls — even if my number is on the Do
+                    Not Call registry. Message &amp; data rates may apply.
+                    <strong>Consent is not required to obtain services.</strong>
+                    This is a TCPA consent.
+                  </div>
+                </div>
+                <button class="s4-submit" onclick="submitNewUser()">
+                  Find My Best Rates →
+                </button>
+              </div>
+            </div>
+
+            <!-- ═══ PANEL 4: SENDING TO LENDERS ═══ -->
+            <div class="sf-panel" id="panelSending">
+              <div class="s5-body">
+                <div class="s5-spin"></div>
+                <div class="s5-title" id="s5Title">
+                  Sending your profile to lenders…
+                </div>
+                <div class="s5-sub" id="s5Sub">Matching with 300+ lenders</div>
+                <div class="s5-lenders">
+                  <div
+                    class="s5-lchip"
+                    style="background: #00a8e0; animation-delay: 0s"
+                  >
+                    SO
+                  </div>
+                  <div
+                    class="s5-lchip"
+                    style="background: #6c47ff; animation-delay: 0.3s"
+                  >
+                    UP
+                  </div>
+                  <div
+                    class="s5-lchip"
+                    style="background: #f5a623; animation-delay: 0.6s"
+                  >
+                    BE
+                  </div>
+                  <div
+                    class="s5-lchip"
+                    style="background: #4285f4; animation-delay: 0.9s"
+                  >
+                    LC
+                  </div>
+                  <div
+                    class="s5-lchip"
+                    style="background: #e5534b; animation-delay: 1.2s"
+                  >
+                    PR
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ═══ PANEL 5: WELCOME BACK SCREEN + OFFERS ═══ -->
+            <div class="sf-panel" id="panelWelcome">
+              <div class="s-wb">
+                <div class="wb-hero">
+                  <div class="wb-hi" id="wbHi">Hey, <em>John!</em> 👋</div>
+                  <div class="wb-msg" id="wbMsg">
+                    We found 12 matched offers for you.
+                  </div>
+                </div>
+                <div class="wb-offers-title">Your top matched offers</div>
+                <div id="wbOffers"></div>
+                <button
+                  class="wb-viewall"
+                  onclick="
+                    document
+                      .getElementById('loans')
+                      .scrollIntoView({ behavior: 'smooth' })
+                  "
+                >
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 14 14"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  >
+                    <path d="M2 7h10M7 3l4 4-4 4" />
+                  </svg>
+                  View All Rates Below
+                </button>
+                <div class="wb-ref" id="wbRef"></div>
+                <p class="wb-notme" onclick="resetForm()">
+                  Not you? Start fresh →
+                </p>
+              </div>
+            </div>
+
+            <div class="sf-card-ft">
+              256-bit encrypted · No hard credit pull · Free forever
+            </div>
+          </div>
+
+          <div class="sf-float f1">
+            <div class="sf-fv">187<span>K+</span></div>
+            <div class="sf-fl">users this month</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <div class="stats">
+      <div class="stats-in">
+        <div>
+          <div class="sn">$<em>482</em>M+</div>
+          <div class="sd">total saved by users</div>
+        </div>
+        <div class="sdiv"></div>
+        <div>
+          <div class="sn"><em>300</em>+</div>
+          <div class="sd">verified lenders</div>
+        </div>
+        <div class="sdiv"></div>
+        <div>
+          <div class="sn"><em>2</em>m 38s</div>
+          <div class="sd">avg. time to best rate</div>
+        </div>
+        <div class="sdiv"></div>
+        <div>
+          <div class="sn"><em>4.8</em>★</div>
+          <div class="sd">Trustpilot rating</div>
+        </div>
+        <div class="sdiv"></div>
+        <div>
+          <div class="sn">$<em>0</em></div>
+          <div class="sd">cost to you — always</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LOAN TABLE -->
+    <section class="tbl-sec" id="loans">
+      <div class="tbl-in">
+        <div class="tbl-ctrl">
+          <div>
+            <div class="kicker">Live comparison</div>
+            <div class="sec-h">Today's Best Personal Loan Rates</div>
+          </div>
+          <div class="chips">
+            <div class="chip on">All credit</div>
+            <div class="chip">Fair credit</div>
+            <div class="chip">Bad credit</div>
+            <div class="chip">Lowest APR</div>
+          </div>
+        </div>
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Lender</th>
+                <th>APR Range</th>
+                <th>Loan Amount</th>
+                <th>Min. Credit</th>
+                <th>Funding</th>
+                <th>vs Avg. Save</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="loanTbody"></tbody>
+          </table>
+          <div class="tbl-ft">
+            Rates updated hourly · Representative APRs · eRateSaver earns a
+            referral fee upon application
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products" id="insurance">
+      <div class="prod-in">
+        <div class="kicker">All products</div>
+        <div
+          class="sec-h"
+          style="font-size: clamp(26px, 3vw, 36px); margin-top: 6px"
+        >
+          Everything you can compare
+        </div>
+        <div class="prod-grid">
+          <div class="pc feat">
+            <div class="pc-tag">Popular</div>
+            <div class="pc-n">01</div>
+            <div class="pc-ico">
+              <svg viewBox="0 0 20 20">
+                <rect x="2" y="4" width="16" height="12" rx="2" />
+                <path d="M6 4V3a1 1 0 012 0v1M12 4V3a1 1 0 012 0v1" />
+                <path d="M5 9h10M5 12h6" />
+              </svg>
+            </div>
+            <div class="pc-t">Personal Loans</div>
+            <div class="pc-d">
+              From 6.99% APR. Compare 12 real offers — fair and bad credit
+              welcome.
+            </div>
+            <div class="pc-m">$1K – $100K · 12–84 months</div>
+            <a href="#" class="pc-link">Compare now →</a>
+          </div>
+          <div class="pc">
+            <div class="pc-n">02</div>
+            <div class="pc-ico">
+              <svg viewBox="0 0 20 20">
+                <circle cx="10" cy="10" r="8" />
+                <path d="M10 6v4l3 2" />
+              </svg>
+            </div>
+            <div class="pc-t">Payday Loans</div>
+            <div class="pc-d">
+              Short-term cash fast. Full APR shown — we never hide the cost.
+            </div>
+            <div class="pc-m">$100 – $2,500 · 2–4 weeks</div>
+            <a href="#" class="pc-link">Compare now →</a>
+          </div>
+          <div class="pc">
+            <div class="pc-n">03</div>
+            <div class="pc-ico">
+              <svg viewBox="0 0 20 20">
+                <path d="M2 11l8-8 8 8" />
+                <path d="M4 11v7h4v-5h4v5h4v-7" />
+              </svg>
+            </div>
+            <div class="pc-t">Home Insurance</div>
+            <div class="pc-d">
+              Real-time quotes from 30+ carriers. Not leads — actual prices.
+            </div>
+            <div class="pc-m">Real-time · 30+ carriers</div>
+            <a href="#" class="pc-link">Get quotes →</a>
+          </div>
+          <div class="pc">
+            <div class="pc-n">04</div>
+            <div class="pc-ico">
+              <svg viewBox="0 0 20 20">
+                <path d="M3 12l2-6h10l2 6" />
+                <rect x="2" y="12" width="16" height="5" rx="1" />
+                <circle cx="6" cy="17" r="2" />
+                <circle cx="14" cy="17" r="2" />
+              </svg>
+            </div>
+            <div class="pc-t">Auto Insurance</div>
+            <div class="pc-d">
+              Live quotes from 50+ carriers. Compare and buy in minutes.
+            </div>
+            <div class="pc-m">Live quotes · 50+ carriers</div>
+            <a href="#" class="pc-link">Get quotes →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how" id="how">
+      <div class="how-in">
+        <div class="kicker">Simple process</div>
+        <div
+          class="sec-h"
+          style="font-size: clamp(26px, 3vw, 36px); margin-top: 6px"
+        >
+          Three steps to a better rate
+        </div>
+        <div class="how-grid">
+          <div class="how-step">
+            <div class="hn">01</div>
+            <div class="hh">Enter your email</div>
+            <p class="hp">
+              Returning users get instant pre-filled offers. New users complete
+              a short 60-second form — no account required.
+            </p>
+          </div>
+          <div class="how-step">
+            <div class="hn">02</div>
+            <div class="hh">We match you instantly</div>
+            <p class="hp">
+              Our engine checks 300+ lenders against your profile in real time.
+              Soft pull only — your credit score stays untouched.
+            </p>
+          </div>
+          <div class="how-step">
+            <div class="hn">03</div>
+            <div class="hh">Pick your best offer</div>
+            <p class="hp">
+              See offers ranked by APR, monthly cost, and how much you'd save
+              vs. the national average. Apply in one click.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="test">
+      <div class="test-in">
+        <div class="kicker">Real savings, real people</div>
+        <div
+          class="sec-h"
+          style="font-size: clamp(26px, 3vw, 36px); margin-top: 6px"
+        >
+          What our users say
+        </div>
+        <div class="test-grid">
+          <div class="tc">
+            <div class="tc-stars">★★★★★</div>
+            <p class="tc-q">
+              "I had a 603 credit score and still found a personal loan at 18.9%
+              APR. My bank quoted 29%. Took 4 minutes."
+            </p>
+            <div class="tc-p">
+              <div class="tc-av">MR</div>
+              <div>
+                <div class="tc-nm">Marcus R.</div>
+                <div class="tc-dt">Dallas TX · Personal Loan</div>
+                <div class="tc-sv">+$1,240/yr saved</div>
+              </div>
+            </div>
+          </div>
+          <div class="tc">
+            <div class="tc-stars">★★★★★</div>
+            <p class="tc-q">
+              "Switched auto insurance through eRateSaver. Cut my premium from
+              $187/mo to $112. The quotes were actually real — not bait and
+              switch."
+            </p>
+            <div class="tc-p">
+              <div class="tc-av">JD</div>
+              <div>
+                <div class="tc-nm">Jennifer D.</div>
+                <div class="tc-dt">Phoenix AZ · Auto Insurance</div>
+                <div class="tc-sv">+$900/yr saved</div>
+              </div>
+            </div>
+          </div>
+          <div class="tc">
+            <div class="tc-stars">★★★★☆</div>
+            <p class="tc-q">
+              "Needed $800 fast. Compared 6 payday options side by side with the
+              full APR shown. Picked the cheapest. No surprises."
+            </p>
+            <div class="tc-p">
+              <div class="tc-av">TK</div>
+              <div>
+                <div class="tc-nm">Thomas K.</div>
+                <div class="tc-dt">Memphis TN · Payday Loan</div>
+                <div class="tc-sv">+$140 in fees avoided</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="cta-in">
+        <div>
+          <div class="cta-h">
+            Ready to stop paying<br />the <em>wrong rate?</em>
+          </div>
+          <p class="cta-sub">
+            Join 187,000+ Americans who compared rates this month. Free, fast,
+            won't affect your credit.
+          </p>
+        </div>
+        <div class="cta-btns">
+          <button
+            class="btn-main"
+            onclick="
+              document.getElementById('sfEmailInput').focus();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            "
+          >
+            Compare My Rate →
+          </button>
+          <button
+            class="btn-ghost"
+            onclick="
+              document
+                .getElementById('how')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+          >
+            How it works
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="ft-in">
+        <div class="ft-top">
+          <div>
+            <div class="ft-logo"><em>e</em>RateSaver</div>
+            <p class="ft-desc">
+              A free comparison marketplace connecting Americans with the best
+              loan and insurance rates. Paid by partners — never by you.
+            </p>
+          </div>
+          <div class="ft-col">
+            <h4>Products</h4>
+            <a href="#">Personal Loans</a><a href="#">Payday Loans</a
+            ><a href="#">Home Insurance</a><a href="#">Auto Insurance</a>
+          </div>
+          <div class="ft-col">
+            <h4>Resources</h4>
+            <a href="#">APR Calculator</a><a href="#">Credit Score Guide</a
+            ><a href="#">Insurance 101</a><a href="#">Blog</a>
+          </div>
+          <div class="ft-col">
+            <h4>Company</h4>
+            <a href="#">About Us</a><a href="#">How We're Paid</a
+            ><a href="#">Privacy Policy</a><a href="#">Terms of Service</a>
+          </div>
+        </div>
+        <hr class="ft-hr" />
+        <div class="ft-bot">
+          <span class="ft-copy"
+            >© 2025 eRateSaver.com · All rights reserved</span
+          >
+          <div class="ft-links">
+            <a href="#">Privacy</a><a href="#">Terms</a><a href="#">CCPA</a
+            ><a href="#">Accessibility</a>
+          </div>
+        </div>
+        <p class="ft-disc">
+          eRateSaver.com is not a lender. We connect consumers with third-party
+          lenders and insurance carriers. Loan and insurance offers are subject
+          to credit approval and applicable state laws. Payday loans carry high
+          APRs and should be used for short-term financial needs only.
+          Representative APRs shown. NMLS #XXXXXXX. Equal Housing Lender.
+        </p>
+      </div>
+    </footer>
+
+    <script src="{{ url_for('static', path='js/app.js') }}"></script>
+  </body>
+</html>
