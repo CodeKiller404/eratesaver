@@ -7,7 +7,12 @@ from sqlalchemy.orm import DeclarativeBase
 
 logger = logging.getLogger(__name__)
 
-DB_DIR = os.path.dirname(os.path.abspath(__file__))
+# Use /tmp on Render (read-only FS), else local database/ dir for dev
+if os.environ.get("RENDER"):
+    DB_DIR = "/tmp"
+else:
+    DB_DIR = os.path.dirname(os.path.abspath(__file__))
+
 DB_PATH = os.path.join(DB_DIR, "eratesaver.db")
 DATABASE_URL = f"sqlite+aiosqlite:///{DB_PATH}"
 
